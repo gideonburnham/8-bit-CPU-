@@ -15,7 +15,8 @@ Program Counter: Tracks instruction addresses and supports conditional and uncon
 Memory: Supports instruction storage and data read/write operations.
 Status Flags: Includes zero and carry flags for conditional branching.
 
-Insert a screenshot of your complete CPU here.
+<img width="1096" height="1005" alt="image" src="https://github.com/user-attachments/assets/be75aec0-3de2-4ee2-939d-c28c6625f992" />
+
 
 Instruction Set Architecture
 
@@ -43,7 +44,8 @@ Halts when the counter reaches zero.
 
 Expected output: A, 9, 8, 7, 6, 5, 4, 3, 2, 1 (hexadecimal).
 
-Insert your demonstration video link here.
+Video Link:
+https://youtu.be/djBPLWYJId0
 
 Tools Used
 Logisim
