@@ -1,6 +1,6 @@
-# 8-bit-CPU-
+# 8-bit-CPU
 8-Bit CPU
-Overview NOT DONE
+Overview
 
 Designed and simulated a custom 8-bit CPU from scratch in Logisim, featuring a hardwired control unit, a custom 14-instruction ISA, and a fully functional datapath.
 
